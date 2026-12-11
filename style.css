@@ -200,7 +200,7 @@ header {
 
     .list_div {
         display: flex;
-        gap: 60px;
+        gap: 0px;
         align-items: center;
         padding-left: 40px;
         justify-content: space-between;
@@ -313,4 +313,56 @@ header {
     gap: 20px;
     padding-left: 8px;
     padding-top: 25px;
+}
+.sec_navv{
+    width: 1039px;
+    margin-left: 85px;
+    height: 521px;
+    border-radius: 5px;
+    border: solid 4px #7352FF;
+      .navvv{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 1035px;
+        height: 50px;
+        background: #7352FF;
+        border-radius: 0px 5px 0px 5px;
+    }
+}
+.collectiv{
+    display: flex;
+    gap: 90px;
+    margin-top: 30px;
+}
+.left_sec3{
+    margin-left: 20px;
+    width: 251px;
+    
+    button{
+        border-radius: 10px;
+        border: none;
+        background: #9fa5b3;
+        width: 102px;
+        height: 26.534400939941406px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+}
+.top_sec3{
+    display: flex;
+    margin-top: 40px;
+    gap: 350px;
+    align-items: center;
+    
+    
+}
+.orovchi_sec3{
+    display: flex;
+}
+.cheers{
+    display: flex;
+    justify-content: space-between;
+    padding: 65px;
 }
