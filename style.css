@@ -261,17 +261,19 @@ header {
     justify-content: space-around;
     margin-top: 50px;
 }
-.p_strelka{
+
+.p_strelka {
     display: flex;
     justify-content: space-around;
 }
-.right_spilt{
+
+.right_spilt {
     width: 899px;
     height: 563px;
     border-radius: 5px;
     border: solid 4px #7352FF;
 
-     .navvv {
+    .navvv {
         display: flex;
         align-items: center;
         justify-content: center;
@@ -281,46 +283,54 @@ header {
         border-radius: 0px 5px 0px 5px;
     }
 }
-.spilt_div{
+
+.spilt_div {
     box-shadow: 0px 2px 2px 2px rgb(168, 166, 166);
     text-align: center;
     width: 200px;
-    
+
     height: 150px;
     border: gray 2px solid;
     border-radius: 5px;
-    span{
+
+    span {
         font-size: 20px;
         font-weight: 400;
 
     }
-    p{
+
+    p {
         font-size: 15px;
         font-weight: 200;
     }
 }
-.orovchi12{
+
+.orovchi12 {
     display: flex;
     padding-top: 70px;
     justify-content: space-around;
 }
-.new_spilt{
+
+.new_spilt {
     display: flex;
     justify-content: space-around;
 }
-.spilt_2main{
+
+.spilt_2main {
     display: flex;
     gap: 20px;
     padding-left: 8px;
     padding-top: 25px;
 }
-.sec_navv{
+
+.sec_navv {
     width: 1039px;
     margin-left: 85px;
     height: 521px;
     border-radius: 5px;
     border: solid 4px #7352FF;
-      .navvv{
+
+    .navvv {
         display: flex;
         align-items: center;
         justify-content: center;
@@ -330,16 +340,18 @@ header {
         border-radius: 0px 5px 0px 5px;
     }
 }
-.collectiv{
+
+.collectiv {
     display: flex;
     gap: 90px;
     margin-top: 30px;
 }
-.left_sec3{
+
+.left_sec3 {
     margin-left: 20px;
     width: 251px;
-    
-    button{
+
+    button {
         border-radius: 10px;
         border: none;
         background: #9fa5b3;
@@ -350,19 +362,115 @@ header {
         gap: 10px;
     }
 }
-.top_sec3{
+
+.top_sec3 {
     display: flex;
     margin-top: 40px;
     gap: 350px;
     align-items: center;
-    
-    
+
+
 }
-.orovchi_sec3{
+
+.orovchi_sec3 {
     display: flex;
 }
-.cheers{
+
+.cheers {
     display: flex;
     justify-content: space-between;
     padding: 65px;
+}
+
+.team_stir {
+    padding: 30px;
+    width: 1194px;
+    height: 646px;
+    display: flex;
+    background: #F7F2E4;
+    border-radius: 7.99px;
+}
+
+.team_stir1 {
+    display: flex;
+    gap: 20px;
+}
+.team_stir2{
+    padding-left: 30px;
+}
+.team_btn{
+    width: 155px;
+    height: 28px;
+    border: solid #6EE4B5 1px;
+    border-radius: 57.56px;
+    margin-bottom: 35px;
+}
+.team_list{
+    display: flex;
+    gap: 130px;
+}
+.team_list1{
+    display: flex;
+    gap: 10px;
+}
+.div_team1{
+    margin-top: 158px;
+}
+.serious_div{
+    display: flex;
+}
+.random_div{
+    margin-top: 370px;
+}
+.random2_div{
+    display: flex;
+}
+.random2_main{
+    margin-top: 70px;
+}
+.spilt1_div {
+    padding-top: 40px;
+    box-shadow: 0px 2px 2px 2px rgb(168, 166, 166);
+    text-align: center;
+    width: 284px;
+    height: 215px;
+    border: gray 2px solid;
+    border-radius: 5px;
+
+    span {
+        font-size: 20px;
+        font-weight: 400;
+
+    }
+
+    p {
+        font-size: 15px;
+        font-weight: 200;
+        color: #616A7E;
+    }
+}
+.div_spilt1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.btn_splt{
+    border-radius: 20px;
+    border: 1px #EDEDED solid;
+    width: 127px;
+    height: 36px;
+    display: flex;
+    gap: 10px;
+}
+.rec_btn{
+    border-radius: 57.56px;
+    border: #6EE4B5 solid 1px ;
+    background: black;
+    color: white;
+    width: 64px;
+    height: 28px;
+}
+.start_div{
+    padding: 45px;
 }
