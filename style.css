@@ -308,6 +308,7 @@ header {
 .orovchi12 {
     display: flex;
     padding-top: 70px;
+    gap: 30px;
     justify-content: space-around;
 }
 
@@ -395,39 +396,54 @@ header {
     display: flex;
     gap: 20px;
 }
-.team_stir2{
+
+.team_stir2 {
     padding-left: 30px;
 }
-.team_btn{
+
+.team_btn {
     width: 155px;
     height: 28px;
     border: solid #6EE4B5 1px;
     border-radius: 57.56px;
     margin-bottom: 35px;
 }
-.team_list{
+
+.team_list {
     display: flex;
     gap: 130px;
 }
-.team_list1{
+
+.team_list1 {
     display: flex;
     gap: 10px;
 }
-.div_team1{
+
+.div_team1 {
     margin-top: 158px;
 }
-.serious_div{
+
+.serious_div {
     display: flex;
 }
-.random_div{
+
+.random_div {
     margin-top: 370px;
 }
-.random2_div{
+
+.random2_div {
     display: flex;
 }
-.random2_main{
+
+.random2_main {
     margin-top: 70px;
 }
+
+.full_orovchi{
+    display: flex;
+    flex-direction: column;
+}
+
 .spilt1_div {
     padding-top: 40px;
     box-shadow: 0px 2px 2px 2px rgb(168, 166, 166);
@@ -449,13 +465,15 @@ header {
         color: #616A7E;
     }
 }
-.div_spilt1{
+
+.div_spilt1 {
     display: flex;
     flex-direction: column;
     gap: 20px;
 
 }
-.btn_splt{
+
+.btn_splt {
     border-radius: 20px;
     border: 1px #EDEDED solid;
     width: 127px;
@@ -463,14 +481,151 @@ header {
     display: flex;
     gap: 10px;
 }
-.rec_btn{
+
+.rec_btn {
     border-radius: 57.56px;
-    border: #6EE4B5 solid 1px ;
+    border: #6EE4B5 solid 1px;
     background: black;
     color: white;
     width: 64px;
     height: 28px;
 }
-.start_div{
+
+.start_div {
     padding: 45px;
+}
+
+.sec_img1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sec_img2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width:767px) {
+    nav {
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        margin-left: 50px;
+    }
+
+    header {
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        margin-left: -10px;
+
+        .hed_input {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+
+            input {
+                width: 231px;
+                height: 56px;
+                border-radius: 21px;
+                border: solid 2px #7352FF;
+                text-align: center;
+            }
+
+            button {
+                background: #7352FF;
+                border-radius: 21px;
+                border: none;
+                height: 56px;
+                width: 149px;
+                margin-left: -50px;
+            }
+        }
+
+        p {
+            font-size: 13px
+        }
+    }
+
+    .new_spilt{
+                display: inline-block;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .sec_img1 {
+        margin-left: 50px;
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+    }
+    .sec_img2{
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        img{
+            width: 390px;
+        }
+    }
+    .sec_navv{
+        display: inline-block;
+        justify-content: center;
+        align-items: center;  
+    }
+    .start_div{
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        margin-left: -55px;
+    }
+    .orovchi12{
+                display: inline-block;
+        justify-content: center;
+        align-items: center;
+        margin-left: 50px;
+        gap: 20px;
+    }
+ 
+
+    .sec_nav {
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .serious_div{
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        margin-left: 30px;
+        .frame67{
+            width: 400px;
+        }
+    }
+    .team_stir{
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        height: 1800px;
+        margin-left: -10px;
+    }
+
+    footer{
+        center{
+
+            img{
+                width: 370px;
+                
+            }
+        }
+    }
+    .full_orovchi{
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+    }
 }
