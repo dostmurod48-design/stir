@@ -326,7 +326,7 @@ header {
 
 .sec_navv {
     width: 1039px;
-    margin-left: 85px;
+    margin: 85px;
     height: 521px;
     border-radius: 5px;
     border: solid 4px #7352FF;
@@ -507,6 +507,38 @@ header {
     justify-content: center;
     align-items: center;
 }
+.text_spilt1{
+    font-weight: 700;
+    font-size: 64px; 
+    text-align: center;
+}
+.bottom_img1{
+    margin-top: 20px;
+    width: 700px;
+}
+.bottom_img2{
+    width: 700px;
+}
+.team_stext{
+    font-weight: 700;
+     font-size: 24px;
+      color: #191919;
+}
+.team_hr{
+    width: 300px;
+     height: 1px;
+}
+.rf1{
+    width: 250px;
+    height: 375px;
+    padding-top: 30px;
+}
+.sec_img3{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    
+}
 
 @media (max-width:767px) {
     nav {
@@ -550,11 +582,7 @@ header {
         }
     }
 
-    .new_spilt{
-                display: inline-block;
-        justify-content: center;
-        align-items: center;
-    }
+
 
     .sec_img1 {
         margin-left: 50px;
@@ -610,8 +638,20 @@ header {
         display: inline-block;
         justify-content: center;
         align-items: center;
+        padding: 0px;
         height: 1800px;
-        margin-left: -10px;
+        width: 375px;
+        margin-left: -4px;
+
+        .team_stir1{
+            .fr1{
+                height: 400px;
+            }
+            .fr2{
+                width: 300px;
+                height: 400px;
+            }
+        }
     }
 
     footer{
@@ -628,4 +668,134 @@ header {
         justify-content: center;
         align-items: center;
     }
+
+    .balandi{
+        margin-left: 11.11px;
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+    }
+    .left_phone{
+        margin-top: 20px;
+        width: 350px;
+        height: 390px;
+        img{
+            width: 240px;
+            
+        }
+        .frame46{
+            width: 28   0px;
+            
+        }
+        
+    }
+    .new_spilt{
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+    }
+    .right_spilt{
+        margin-top: 20px;
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        width: 370px;
+        height: 980px;
+        .navvv{
+            width: 366px;
+        }
+    }
+    .orovchi12{
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        padding-left: 30px;
+    }
+    .text_spilt{
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        
+        .p_strelka{
+            img{
+                width: 100px;
+                height: 80px;
+            }
+            h1{
+                font-size: 37px;
+            }
+        }
+    }
+
+    .orovchi_sec3{
+       margin-left: 0px;
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+
+    }
+    .sec_navv{
+         width: 380px;
+         height: 550px;
+         margin: 0px;
+        .navvv{
+            width: 376px;
+        }
+    }
+    .bottom_img1{
+        width: 300px;
+        padding-left: 30px;
+        height: 35px;
+    }
+    .bottom_img2{
+        padding-left: 30px;
+        margin-top: 30px;
+        width: 300px;
+    }
+    .the_future{
+        margin-left: 25px;
+        img{
+            width: 40px;
+        }
+        p{
+            font-size: 13px;
+        }
+    }
+    .team_stext{
+        font-weight: 700;
+         font-size: 19px; 
+    }
+    .team_list{
+        .team_hr{
+            width: 250px;
+        }
+    }
+
+    .logos{
+        width: 370px;
+        height: 600px;
+        margin: 0;
+        padding-left: 70px;
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+    }
+    .sec33{
+        width: 370px;
+    }
+    
+    .sec_img3{
+        .rf1{
+            width: 220px;
+            margin-left: 90px;
+        }
+        img{
+            width: 380px;
+            margin-top: 40px;
+        }
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+    }
+
 }
